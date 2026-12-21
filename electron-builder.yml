@@ -21,7 +21,7 @@ mac:
   # Ad-hoc signature until an Apple Developer ID is added (see README).
   identity: "-"
   hardenedRuntime: false
-  icon: build/icon.png
+  icon: build/icon-mac.png
 win:
   target:
     - target: nsis
